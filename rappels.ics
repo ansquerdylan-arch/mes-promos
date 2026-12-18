@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:leclerc-518956227-bijoux-d-hiver-2026-11-03@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:E.Leclerc Olonne-sur-Mer : Bijoux d'hiver
@@ -21,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-noel-sera-culturel-2026-11-10@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:E.Leclerc Olonne-sur-Mer : Noël Sera Culturel
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lidl-402389141-tout-schuss-2026-11-19@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Lidl Olonne-sur-Mer : Tout schuss !
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-carte-traiteur-special-fetes-2026-11-24@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:⚡ E.Leclerc Olonne-sur-Mer : Carte Traiteur Spécial Fêtes
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fin-leclerc-518956227-carte-traiteur-special-fetes-2026-11-24@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Carte Traiteur Spécial Fêtes
@@ -72,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-u-traiteur-2026-11-24@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Super U Olonne-sur-Mer : U traiteur
@@ -85,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intermarche-10000056367-les-menus-de-fetes-a-partir-de-10-par-personne-2026-11-27@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Intermarché Longeville-sur-Mer : Les menus de fêtes À partir de 10€ par personne
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-notre-selection-de-noel-2026-12-01@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:E.Leclerc Olonne-sur-Mer : Notre Sélection De Noël
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-la-selection-noel-malin-2026-12-01@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:E.Leclerc Olonne-sur-Mer : La Sélection Noël Malin
@@ -124,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-cadeaux-pour-tous-2026-12-01@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:E.Leclerc Olonne-sur-Mer : Cadeaux pour tous
@@ -137,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-01@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -150,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-01@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -163,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-les-nouveautes-2026-12-02@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Les Nouveautés
@@ -176,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-carrefour-market-2026-12-07@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Carrefour market
@@ -188,60 +188,8 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:leclerc-518956227-la-cave-de-noel-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:E.Leclerc Olonne-sur-Mer : La cave de Noël
-DESCRIPTION:Du 08/12 au 19/12. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:E.Leclerc Olonne-sur-Mer : La cave de Noël
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leclerc-518956227-noel-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:E.Leclerc Olonne-sur-Mer : Noël
-DESCRIPTION:Du 08/12 au 24/12. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:E.Leclerc Olonne-sur-Mer : Noël
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leclerc-518956227-des-fetes-gourmandes-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:E.Leclerc Olonne-sur-Mer : Des Fêtes Gourmandes
-DESCRIPTION:Du 08/12 au 19/12. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:E.Leclerc Olonne-sur-Mer : Des Fêtes Gourmandes
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leclerc-518956227-noel-pour-vos-animaux-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:E.Leclerc Olonne-sur-Mer : Noël pour vos animaux
-DESCRIPTION:Du 08/12 au 26/12. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:E.Leclerc Olonne-sur-Mer : Noël pour vos animaux
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leclerc-518956227-coffrets-beaute-et-soins-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:E.Leclerc Olonne-sur-Mer : Coffrets beauté et soins
@@ -253,21 +201,60 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:intermarche-10000056367-il-etait-une-fois-noel-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
+UID:leclerc-518956227-noel-pour-vos-animaux-2026-12-08@mes-promos
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Intermarché Longeville-sur-Mer : Il était une fois Noël.
-DESCRIPTION:Du 08/12 au 20/12. Ouvre l'appli Mogette pour le détail.
+SUMMARY:E.Leclerc Olonne-sur-Mer : Noël pour vos animaux
+DESCRIPTION:Du 08/12 au 26/12. Ouvre l'appli Mogette pour le détail.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Intermarché Longeville-sur-Mer : Il était une fois Noël.
+DESCRIPTION:E.Leclerc Olonne-sur-Mer : Noël pour vos animaux
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leclerc-518956227-noel-2026-12-08@mes-promos
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:E.Leclerc Olonne-sur-Mer : Noël
+DESCRIPTION:Du 08/12 au 24/12. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:E.Leclerc Olonne-sur-Mer : Noël
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leclerc-518956227-la-cave-de-noel-2026-12-08@mes-promos
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:E.Leclerc Olonne-sur-Mer : La cave de Noël
+DESCRIPTION:Du 08/12 au 19/12. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:E.Leclerc Olonne-sur-Mer : La cave de Noël
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leclerc-518956227-des-fetes-gourmandes-2026-12-08@mes-promos
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:E.Leclerc Olonne-sur-Mer : Des Fêtes Gourmandes
+DESCRIPTION:Du 08/12 au 19/12. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:E.Leclerc Olonne-sur-Mer : Des Fêtes Gourmandes
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intermarche-10000056367-corbeilles-festives-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Intermarché Longeville-sur-Mer : Corbeilles Festives
@@ -279,8 +266,21 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:intermarche-10000056367-il-etait-une-fois-noel-2026-12-08@mes-promos
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Intermarché Longeville-sur-Mer : Il était une fois Noël.
+DESCRIPTION:Du 08/12 au 20/12. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Intermarché Longeville-sur-Mer : Il était une fois Noël.
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-08@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -293,7 +293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-petit-dejeuner-2026-12-14@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Petit-Déjeuner
@@ -306,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-encore-le-temps-d-offrir-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:E.Leclerc Olonne-sur-Mer : Encore le temps d'offrir
@@ -319,7 +319,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-saveurs-de-fin-d-annee-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:E.Leclerc Olonne-sur-Mer : Saveurs de fin d'année
@@ -332,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:intermarche-10000056367-intermarche-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Intermarché Longeville-sur-Mer : Intermarché
@@ -345,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -358,7 +358,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Super U Olonne-sur-Mer : Super U
+DESCRIPTION:Du 15/12 au 10/01. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Super U Olonne-sur-Mer : Super U
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:superu-513574913-super-u-2026-12-15@mes-promos
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -370,21 +383,8 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:superu-513574913-super-u-2026-12-15@mes-promos
-DTSTAMP:20261217T051119Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Super U Olonne-sur-Mer : Super U
-DESCRIPTION:Du 15/12 au 10/01. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Super U Olonne-sur-Mer : Super U
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:action-540561247-la-semaine-d-action-2026-12-16@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Action Olonne-sur-Mer : La Semaine D'Action
@@ -397,32 +397,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-offres-de-la-semaine-e-leclerc-2026-12-17@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Pâtes fraîches -34 % avec la carte (jusqu'au 17/12) · Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12)…)
+SUMMARY:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12) · Spiritueux -34 % (jusqu'au 18/12) · Bougies 34 % en…)
 DESCRIPTION:Du 17/12 au 24/12. Ouvre l'appli Mogette pour le détail.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Pâtes fraîches -34 % avec la carte (jusqu'au 17/12) · Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12)…)
+DESCRIPTION:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12) · Spiritueux -34 % (jusqu'au 18/12) · Bougies 34 % en…)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fin-leclerc-518956227-offres-de-la-semaine-e-leclerc-2026-12-17@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
-SUMMARY:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Pâtes fraîches -34 % avec la carte (jusqu'au 17/12) · Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12)…)
+SUMMARY:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12) · Spiritueux -34 % (jusqu'au 18/12) · Bougies 34 % en…)
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Pâtes fraîches -34 % avec la carte (jusqu'au 17/12) · Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12)…)
+DESCRIPTION:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Laits infantiles -30 % avec la carte (jusqu'au 18/12) · Café L'or -34 % avec la carte (jusqu'au 18/12) · Café Jacques Vabre -34 % avec la carte (jusqu'au 18/12) · Spiritueux -34 % (jusqu'au 18/12) · Bougies 34 % en…)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lidl-402389141-un-reveillon-a-prix-mini-2026-12-17@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⚡ Lidl Olonne-sur-Mer : Un réveillon à prix mini !
@@ -435,7 +435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fin-lidl-402389141-un-reveillon-a-prix-mini-2026-12-17@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Dernier jour : ⚡ Lidl Olonne-sur-Mer : Un réveillon à prix mini !
@@ -447,7 +447,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-17@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -460,7 +460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-pret-pour-un-noel-magique-2026-12-18@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Prêt pour un Noël magique ?
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-autour-du-fromage-2026-12-22@mes-promos
-DTSTAMP:20261217T051119Z
+DTSTAMP:20261218T051018Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Autour Du Fromage
@@ -481,6 +481,19 @@ DESCRIPTION:Du 22/12 au 31/12. Ouvre l'appli Mogette pour le détail.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Carrefour Market Les Sables-d'Olonne : Autour Du Fromage
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:intermarche-10000056367-il-etait-une-fois-noel-2026-12-22@mes-promos
+DTSTAMP:20261218T051018Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Intermarché Longeville-sur-Mer : Il était une fois Noël.
+DESCRIPTION:Du 22/12 au 31/12. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Intermarché Longeville-sur-Mer : Il était une fois Noël.
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
