@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-les-nouveautes-2026-12-02@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Les Nouveautés
@@ -20,46 +20,33 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:leclerc-518956227-les-reveillons-2026-12-22@mes-promos
-DTSTAMP:20270101T130022Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:E.Leclerc Olonne-sur-Mer : Les réveillons
-DESCRIPTION:Du 22/12 au 02/01. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:E.Leclerc Olonne-sur-Mer : Les réveillons
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leclerc-518956227-offres-de-la-semaine-e-leclerc-2026-12-25@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en Ticket E.Leclerc (dès le 05/01) · Soupes et croûtons 34 % en Ticket E.Leclerc (dès le 06/01) · Ampoules 34 % en…)
+SUMMARY:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Foie gras 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Accompagnements 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en…)
 DESCRIPTION:Du 25/12 au 17/01. Ouvre l'appli Mogette pour le détail.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en Ticket E.Leclerc (dès le 05/01) · Soupes et croûtons 34 % en Ticket E.Leclerc (dès le 06/01) · Ampoules 34 % en…)
+DESCRIPTION:⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Foie gras 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Accompagnements 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en…)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fin-leclerc-518956227-offres-de-la-semaine-e-leclerc-2026-12-25@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en Ticket E.Leclerc (dès le 05/01) · Soupes et croûtons 34 % en Ticket E.Leclerc (dès le 06/01) · Ampoules 34 % en…)
+SUMMARY:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Foie gras 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Accompagnements 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en…)
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en Ticket E.Leclerc (dès le 05/01) · Soupes et croûtons 34 % en Ticket E.Leclerc (dès le 06/01) · Ampoules 34 % en…)
+DESCRIPTION:Dernier jour : ⚡ E.Leclerc Olonne-sur-Mer : Offres de la semaine E.Leclerc (Foie gras 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Accompagnements 34 % en Ticket E.Leclerc (jusqu'au 08/01) · Plaid ultra doux Tissaia 9\,00 € (jusqu'au 07/01) · Bébé : les produits petit-déjeuner Blédina 30 % en…)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-special-blanc-2026-12-26@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:E.Leclerc Olonne-sur-Mer : Spécial blanc
@@ -72,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-super-u-2026-12-26@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Super U Olonne-sur-Mer : Super U
@@ -85,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lidl-402389141-ca-vaut-le-coup-2026-12-28@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Lidl Olonne-sur-Mer : Ca vaut le coup.
@@ -98,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefourmarket-247116603-carrefour-market-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Carrefour market
@@ -111,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-trafic-brico-1-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:E.Leclerc Olonne-sur-Mer : Trafic Brico 1
@@ -124,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-magazine-hiver-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:E.Leclerc Olonne-sur-Mer : Magazine Hiver
@@ -137,7 +124,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-epiphanie-et-fromages-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:E.Leclerc Olonne-sur-Mer : Épiphanie et fromages
@@ -149,21 +136,8 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:intermarche-10000056367-intermarche-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Intermarché Longeville-sur-Mer : Intermarché
-DESCRIPTION:Du 29/12 au 10/01. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Intermarché Longeville-sur-Mer : Intermarché
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:intermarche-10000056367-tendances-blanc-2029-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Intermarché Longeville-sur-Mer : Tendances Blanc 2029
@@ -175,21 +149,21 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:superu-513574913-super-u-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+UID:intermarche-10000056367-intermarche-2026-12-29@mes-promos
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Super U Olonne-sur-Mer : Super U
+SUMMARY:Intermarché Longeville-sur-Mer : Intermarché
 DESCRIPTION:Du 29/12 au 10/01. Ouvre l'appli Mogette pour le détail.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Super U Olonne-sur-Mer : Super U
+DESCRIPTION:Intermarché Longeville-sur-Mer : Intermarché
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:superu-513574913-ventes-exceptionnelles-2026-12-29@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Super U Olonne-sur-Mer : Ventes Exceptionnelles
@@ -201,8 +175,21 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:superu-513574913-super-u-2026-12-29@mes-promos
+DTSTAMP:20270102T113933Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Super U Olonne-sur-Mer : Super U
+DESCRIPTION:Du 29/12 au 10/01. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Super U Olonne-sur-Mer : Super U
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:action-540561247-la-semaine-d-action-2026-12-30@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Action Olonne-sur-Mer : La Semaine D'Action
@@ -215,7 +202,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:action-540561247-la-semaine-d-action-2026-12-30@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Action Olonne-sur-Mer : La Semaine D'Action
@@ -228,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-traiteur-permanent-region-2027-01-01@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:E.Leclerc Olonne-sur-Mer : Traiteur Permanent Region
@@ -241,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:leclerc-518956227-etrennes-2027-01-02@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:E.Leclerc Olonne-sur-Mer : Etrennes
@@ -253,21 +240,8 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:carrefourmarket-247116603-veganuary-2027-01-05@mes-promos
-DTSTAMP:20270101T130022Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Carrefour Market Les Sables-d'Olonne : Veganuary
-DESCRIPTION:Du 05/01 au 17/01. Ouvre l'appli Mogette pour le détail.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Carrefour Market Les Sables-d'Olonne : Veganuary
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:carrefourmarket-247116603-carrefour-market-2027-01-05@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Carrefour Market Les Sables-d'Olonne : Carrefour market
@@ -279,8 +253,21 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:carrefourmarket-247116603-veganuary-2027-01-05@mes-promos
+DTSTAMP:20270102T113933Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Carrefour Market Les Sables-d'Olonne : Veganuary
+DESCRIPTION:Du 05/01 au 17/01. Ouvre l'appli Mogette pour le détail.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Carrefour Market Les Sables-d'Olonne : Veganuary
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:intermarche-10000056367-intermarche-2027-01-05@mes-promos
-DTSTAMP:20270101T130022Z
+DTSTAMP:20270102T113933Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Intermarché Longeville-sur-Mer : Intermarché
